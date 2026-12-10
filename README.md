@@ -22,3 +22,6 @@ Due to its compliant nature, we agreed that it would be the best way in which a 
 **What are McKibben Muscles?**
 They are flexible, pneumatic artificial muscles that contract like biological muscles when pressurized with air or fluid. It consists of an inner stretchy tube (bladder) made of latex, rubber, or silicone sits inside a flexible, braided outer sleeve (often nylon or polyethylene) with sealed ends.
 
+
+https://github.com/user-attachments/assets/4d4b9675-64ad-4d3d-a3b9-b4dc0b24ecf8
+
