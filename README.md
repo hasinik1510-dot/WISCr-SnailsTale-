@@ -9,6 +9,8 @@ We explored several designs, and the actuation of the McKibben Muscle, via pneum
      force) that are transmitted to the substrate - deformation interacts with mucus
   5. Forward progression: wave progresses along the the foot, and body advances
 
+Hence replicating a Snail's unique monotaxic movement could possibly open new arenas to fields like cleaning, where the snail's "mucus" could be replaced with lubrication/cleaning fluid. Application in burrowing, and possibly suction, could also be possible field of exploration.
+
 **The advantages of the Monotaxic motion that Snail exhibit include:**
 1. Force: monotaxic locomotion is a low-geared system - capable of moving large masses and overcoming substantial resistance
 2. Traction: broad stationary contact - so better traction (tangential force that creates motion between body and surface), on sandy surfaces
