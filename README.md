@@ -11,6 +11,9 @@ We explored several designs, and the actuation of the McKibben Muscle, via pneum
 
 Hence replicating a Snail's unique monotaxic movement could possibly open new arenas to fields like cleaning, where the snail's "mucus" could be replaced with lubrication/cleaning fluid. Application in burrowing, and possibly suction, could also be possible field of exploration.
 
+https://github.com/user-attachments/assets/84433531-991d-4a6f-8a36-8a0d92408ad1
+Source: Underside of a Snail's motion,_"The mechanics of the adhesive locomotion of terrestrial gastropods"_, by Janice H Lai, Juan C del Alamo, Javier Rodríguez-Rodríguez, Juan C Lasheras
+
 **The advantages of the Monotaxic motion that Snail exhibit include:**
 1. Force: monotaxic locomotion is a low-geared system - capable of moving large masses and overcoming substantial resistance
 2. Traction: broad stationary contact - so better traction (tangential force that creates motion between body and surface), on sandy surfaces
